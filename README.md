@@ -1,5 +1,9 @@
 # The World in One Day — Sunday 6 December 2026
 
+[![news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/bexjeh/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/bexjeh/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
+
 Entry for the make.fun bounty **news-image-20261206**: sum up
 6 December 2026's world news in one image (1024×1024 PNG).
 
